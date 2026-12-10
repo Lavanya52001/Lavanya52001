@@ -1,16 +1,20 @@
-## Hi there 👋
+Hi 👋, I'm Lavanya!
 
-<!--
-**Lavanya52001/Lavanya52001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 MCA Graduate | Aspiring Java Full Stack Developer
 
-Here are some ideas to get you started:
+💻 Passionate about building responsive, user-friendly web applications and exploring new technologies.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+🚀 Skills & Technologies:
+- Programming: Java, JavaScript
+- Frontend: HTML, CSS, React.js
+- Backend: Core Java, Spring Boot
+- Database: MySQL
+- Tools: Git, GitHub, VS Code
+
+🌱 Currently improving my skills in Java Full Stack Development, React.js, and problem-solving.
+
+🎯 Career Goal: To start my career as a Software Developer and contribute to real-world projects while continuously learning and growing.
+
+📌 I believe in continuous learning, practical implementation, and turning ideas into reality.
+
+📫 Let's connect and grow together!
