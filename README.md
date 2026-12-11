@@ -88,28 +88,6 @@ I enjoy learning new technologies, solving problems, and building practical appl
 
 ---
 
-## 📂 Academic Projects
-
-### 1. Job Seeker Skill Gap Analyser
-**Technologies:** Python, Boto3, AWS Lambda, Amazon S3, AWS Textract
-
-- Developed a cloud-based platform to help job seekers identify missing skills for their targeted domain.
-- Used AWS serverless services and document-processing technologies.
-
-### 2. Patient Record Management System
-**Technologies:** Web Technologies
-
-- Developed a web application to digitally store and manage patient records.
-- Provided access to previous medical history.
-
-### 3. E-Commerce Platform for Farmers
-**Technologies:** Web Technologies
-
-- Developed an online platform connecting farmers directly with buyers.
-- Helps farmers sell crops while reducing dependence on middlemen.
-
----
-
 ## 🌱 Currently Learning
 
 - Advanced Java Programming
