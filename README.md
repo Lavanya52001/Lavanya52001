@@ -76,17 +76,6 @@ I enjoy learning new technologies, solving problems, and building practical appl
 
 ---
 
-## 🎓 Education
-
-| Qualification | Institution | Year | Result |
-|---|---|---|---|
-| MCA | Basaveshwar Engineering College, Bagalkot | 2023–2025 | 8.5 CGPA |
-| BCA | Basaveshwar Science College, Bagalkot | 2019–2022 | 78.47% |
-| PUC | Basaveshwar Science College, Bagalkot | 2019 | 64.66% |
-| SSLC | Basaveshwar New High School, Bagalkot | 2017 | 74.88% |
-
----
-
 ## 💼 Internship Experience
 
 **Python Development Intern**
